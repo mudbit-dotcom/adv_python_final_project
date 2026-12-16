@@ -12,7 +12,7 @@ Using pandas, I separated cosmetics into six commonly used categories: face wash
 
 Outputs
 
-You can see the output of the full data set which contains all cosmetics from openbeautyfacts.org in beauty_data.jsonl. You can find a cleaned output of all the categories's ingredients, product type, and brand name in cosmetics.json.
+You can see the output of the cleaned data of all the categories's ingredients, product type, and brand name in cosmetics.json.
 
 Running the analysis yourself
 
